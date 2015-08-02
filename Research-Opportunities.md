@@ -1,5 +1,3 @@
-# Research opportunities
-
 In the context of the Blended Workflow project, we have open full-time research opportunities for PhD and MSc studies, and part-time internships for students that want to develop research skills by working in an exciting and innovative project. If you are interested, please, contact the project coordinator.
 
 The internships have a 30 hours duration and to apply for it a minimum set of competences is required: The students must master the concepts and technologies taught in the Software Engineering course.
