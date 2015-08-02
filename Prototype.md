@@ -1,4 +1,4 @@
-# Prototype
+## Prototype
 
 A first prototype was developed on top of the YAWL activity-based engine. Currently, a designer is being implemented which integrates Xtext with a shared repository which contains the Blended Workflow models and running instances.
 
