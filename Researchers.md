@@ -1,6 +1,7 @@
 # Current Researchers
 
 * António Rito Silva (Coordinator)
+* Vicente García-Diáz (Visiting from the University of Oviedo)
 
 # Past Researchers
 
