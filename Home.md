@@ -1,1 +1,1 @@
-The project page is on [https://socialsoftware.github.io/blended/](https://socialsoftware.github.io/blended/)
+The project's page is on [https://socialsoftware.github.io/blended/](https://socialsoftware.github.io/blended/)
